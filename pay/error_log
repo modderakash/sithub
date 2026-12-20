@@ -1,0 +1,672 @@
+[26-Jun-2025 21:36:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay1.php on line 37
+[26-Jun-2025 21:36:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/adddeposit.php on line 63
+[26-Jun-2025 21:36:37 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/xxubtdba/public_html/pay/adddeposit.php on line 63
+[26-Jun-2025 21:37:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay2.php on line 38
+[26-Jun-2025 21:47:36 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay2.php on line 38
+[26-Jun-2025 21:47:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay1.php on line 37
+[26-Jun-2025 21:48:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay2.php on line 38
+[26-Jun-2025 21:48:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay1.php on line 37
+[26-Jun-2025 21:57:08 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/wepay2.php on line 38
+[27-Jun-2025 13:16:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/xxubtdba/public_html/pay/adddeposit.php on line 63
+[27-Jun-2025 13:16:56 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/xxubtdba/public_html/pay/adddeposit.php on line 63
+[27-Jun-2025 22:57:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[27-Jun-2025 22:57:26 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 01:20:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 01:20:50 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 08:48:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 08:48:51 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 10:20:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 10:20:29 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 11:19:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 11:19:49 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 05:55:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:00:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:01:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:06:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:09:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:15:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:16:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 06:18:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[28-Jun-2025 11:51:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 11:51:42 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 14:50:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 14:50:03 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 14:57:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 14:57:09 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 19:00:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 19:00:16 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 22:36:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[28-Jun-2025 22:36:30 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 06:19:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 06:19:15 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 14:49:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 14:49:17 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 17:21:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 17:21:53 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 19:12:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[29-Jun-2025 19:12:37 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 07:49:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 07:49:52 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 13:21:39 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 13:21:39 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 22:32:46 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 22:32:46 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[30-Jun-2025 17:03:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/adddeposit.php(1): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[01-Jul-2025 07:56:45 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/wepay1.php on line 37
+[01-Jul-2025 07:56:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/wepay1.php on line 37
+[02-Jul-2025 18:34:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[02-Jul-2025 18:34:57 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[02-Jul-2025 13:06:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[02-Jul-2025 13:15:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[02-Jul-2025 13:21:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/zvlfajkg/public_html/serive/samparka.php:2
+Stack trace:
+#0 /home/zvlfajkg/public_html/serive/samparka.php(2): mysqli_connect('localhost', 'zvlfajkg_game', 'zvlfajkg_game', 'zvlfajkg_game')
+#1 /home/zvlfajkg/public_html/pay/checksuccesspay.php(2): include('/home/zvlfajkg/...')
+#2 {main}
+  thrown in /home/zvlfajkg/public_html/serive/samparka.php on line 2
+[03-Jul-2025 12:46:48 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[03-Jul-2025 12:46:48 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[04-Jul-2025 10:41:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[04-Jul-2025 10:41:18 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/zvlfajkg/public_html/pay/adddeposit.php on line 63
+[15-Jul-2025 14:52:12 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[15-Jul-2025 15:10:52 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[27-Sep-2025 19:02:24 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[27-Sep-2025 19:43:32 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[27-Sep-2025 20:10:49 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 09:53:41 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 09:53:41 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 11:24:35 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 11:34:25 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 12:33:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 12:37:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 14:57:34 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[28-Sep-2025 16:09:34 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[29-Sep-2025 11:31:42 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[29-Sep-2025 17:57:06 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[30-Sep-2025 16:14:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[30-Sep-2025 16:22:49 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[30-Sep-2025 20:07:42 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[30-Sep-2025 21:42:51 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[30-Sep-2025 22:34:42 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[01-Oct-2025 10:00:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[01-Oct-2025 12:08:04 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[01-Oct-2025 17:32:29 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[01-Oct-2025 19:11:44 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[02-Oct-2025 12:39:27 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 10:07:23 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 12:23:09 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 13:37:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 13:37:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 17:52:52 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 17:54:55 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 20:19:30 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[03-Oct-2025 20:57:10 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 10:10:46 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 18:32:27 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 19:16:07 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 22:16:12 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 23:43:23 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[04-Oct-2025 23:54:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 05:42:25 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 07:58:10 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 08:31:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 08:42:42 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 09:17:54 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 12:15:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/depositconfirm.php on line 35
+[05-Oct-2025 12:15:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/depositconfirm.php on line 36
+[05-Oct-2025 12:15:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/depositconfirm.php on line 44
+[05-Oct-2025 13:37:53 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 15:22:20 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 17:28:05 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[05-Oct-2025 17:56:20 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[06-Oct-2025 14:47:39 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[06-Oct-2025 18:51:50 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[07-Oct-2025 11:50:09 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[07-Oct-2025 13:13:43 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[08-Oct-2025 10:59:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/kuberman/public_html/pay/adddeposit.php on line 63
+[14-Jul-2026 01:15:07 Asia/Kolkata] PHP Notice:  Undefined index: token in /home/jaiclub78/public_html/pay/adddeposit.php on line 12
+[14-Jul-2026 01:17:26 Asia/Kolkata] PHP Notice:  Undefined index: token in /home/jaiclub78/public_html/pay/adddeposit.php on line 12
+[14-Jul-2026 01:18:53 Asia/Kolkata] PHP Notice:  Undefined index: token in /home/jaiclub78/public_html/pay/adddeposit.php on line 12
+[14-Jul-2026 01:21:13 Asia/Kolkata] PHP Notice:  Undefined index: token in /home/jaiclub78/public_html/pay/adddeposit.php on line 12
+[14-Jul-2026 01:41:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[14-Jul-2026 17:30:25 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[14-Jul-2026 18:36:18 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[14-Jul-2026 18:58:54 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[14-Jul-2026 19:19:00 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 06:42:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 09:14:46 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 11:36:09 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 13:26:10 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 13:49:52 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 13:52:52 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 14:05:24 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 14:13:23 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 14:15:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 17:26:43 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 18:59:32 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 19:33:32 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 20:56:40 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 21:42:16 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[15-Jul-2026 21:48:25 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 10:05:26 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 12:12:40 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 60
+[16-Jul-2026 12:12:40 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 61
+[16-Jul-2026 12:12:40 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 67
+[16-Jul-2026 12:13:10 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 12:51:55 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 17:12:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 20:24:27 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 20:32:06 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 20:50:03 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[16-Jul-2026 21:59:18 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 07:48:06 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 09:37:00 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:01:56 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:12:29 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:23:16 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:24:01 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:24:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 35
+[17-Jul-2026 11:24:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 36
+[17-Jul-2026 11:24:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 44
+[17-Jul-2026 11:53:00 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 11:58:26 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 16:12:19 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 16:25:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 16:28:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 18:34:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 21:10:01 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[17-Jul-2026 21:12:47 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 07:58:11 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 08:41:22 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 09:12:16 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 09:16:16 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 11:38:53 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[18-Jul-2026 14:41:53 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 10:00:30 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 60
+[19-Jul-2026 10:00:30 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 61
+[19-Jul-2026 10:00:30 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 67
+[19-Jul-2026 10:24:21 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 10:39:29 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 11:09:04 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 11:45:45 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 13:50:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 17:01:59 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[19-Jul-2026 19:49:18 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[20-Jul-2026 13:09:43 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[20-Jul-2026 13:10:04 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 60
+[20-Jul-2026 13:10:04 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 61
+[20-Jul-2026 13:10:04 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/wepay.php on line 67
+[20-Jul-2026 17:34:15 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[20-Jul-2026 18:20:22 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[21-Jul-2026 09:11:22 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[21-Jul-2026 11:18:05 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 16
+[21-Jul-2026 11:18:05 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 26
+[21-Jul-2026 11:18:08 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 26
+[21-Jul-2026 11:18:09 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 26
+[21-Jul-2026 11:18:13 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 26
+[21-Jul-2026 11:18:20 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/jaiclub78/public_html/pay/wepay.php on line 26
+[22-Jul-2026 10:10:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[22-Jul-2026 10:10:21 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 35
+[22-Jul-2026 10:10:21 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 36
+[22-Jul-2026 10:10:21 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/depositconfirm.php on line 44
+[22-Jul-2026 11:01:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[22-Jul-2026 12:39:49 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[22-Jul-2026 13:06:43 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[22-Jul-2026 13:36:36 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 09:47:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 10:17:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 11:51:31 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 13:56:34 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 18:32:58 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 19:02:13 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 19:05:00 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[23-Jul-2026 20:51:31 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[24-Jul-2026 07:19:02 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[24-Jul-2026 07:30:37 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[24-Jul-2026 14:16:15 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[24-Jul-2026 14:23:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[24-Jul-2026 17:13:08 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[25-Jul-2026 11:47:30 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[25-Jul-2026 12:24:14 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[25-Jul-2026 15:57:28 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/jaiclub78/public_html/pay/adddeposit.php on line 63
+[07-Aug-2026 10:24:18 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/adddeposit.php on line 63
+[07-Aug-2026 10:24:18 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 10:27:20 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 10:28:23 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 14:49:26 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/adddeposit.php on line 63
+[07-Aug-2026 14:49:26 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 15:07:05 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/adddeposit.php on line 63
+[07-Aug-2026 15:07:05 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 16:37:08 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 17:07:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/wepay.php on line 37
+[07-Aug-2026 17:57:33 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/adddeposit.php on line 63
+[07-Aug-2026 17:57:33 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[07-Aug-2026 17:58:34 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[21-Aug-2026 22:53:28 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[25-Aug-2026 12:15:17 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/tirangaplay1/public_html/pay/adddeposit.php on line 63
+[25-Aug-2026 12:15:17 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/tirangaplay1/public_html/pay/adddeposit.php on line 70
+[02-Sep-2026 21:30:23 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[02-Sep-2026 22:01:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[02-Sep-2026 22:52:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 15:03:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 15:13:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 18:25:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 19:40:28 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 22:05:33 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[03-Sep-2026 23:37:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "order_id" in /home/yaarwin8/public_html/pay/heyrtnl.php on line 18
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/yaarwin8/public_html/pay/jerrylawler.php on line 26
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/jerrylawler.php on line 27
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/yaarwin8/public_html/pay/jerrylawler.php on line 28
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/yaarwin8/public_html/pay/jerrylawler.php on line 29
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/yaarwin8/public_html/pay/usdt.php on line 54
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/usdt.php on line 55
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/yaarwin8/public_html/pay/usdt.php on line 56
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/yaarwin8/public_html/pay/usdt.php on line 57
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "amount" in /home/yaarwin8/public_html/pay/watchpay.php on line 17
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/watchpay.php on line 18
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/yaarwin8/public_html/pay/wepay.php on line 28
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/wepay.php on line 29
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/yaarwin8/public_html/pay/wepay.php on line 30
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/yaarwin8/public_html/pay/wepay.php on line 31
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/yaarwin8/public_html/pay/wepay2.php on line 29
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/wepay2.php on line 30
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/yaarwin8/public_html/pay/wepay2.php on line 31
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/yaarwin8/public_html/pay/wepay2.php on line 32
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/yaarwin8/public_html/pay/wepay3.php on line 28
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/yaarwin8/public_html/pay/wepay3.php on line 29
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/yaarwin8/public_html/pay/wepay3.php on line 30
+[04-Sep-2026 04:20:36 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/yaarwin8/public_html/pay/wepay3.php on line 31
+[04-Sep-2026 04:20:41 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/heyrtnl.php on line 29
+[04-Sep-2026 12:42:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 35
+[04-Sep-2026 12:42:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 36
+[04-Sep-2026 12:42:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 44
+[04-Sep-2026 12:43:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 13:11:40 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 13:35:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:35:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:35:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 13:35:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:35:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:35:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 13:36:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:36:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:36:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 13:36:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:36:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:36:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 13:40:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:40:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:40:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 13:48:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 13:48:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 13:48:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 14:00:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 14:00:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 14:00:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 15:30:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 15:30:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 15:30:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 15:44:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 15:44:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 35
+[04-Sep-2026 15:44:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 36
+[04-Sep-2026 15:44:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/depositconfirm.php on line 44
+[04-Sep-2026 16:25:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 16:25:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 16:25:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 16:25:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 16:25:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 16:25:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 17:11:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 17:11:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 17:11:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 17:11:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 17:12:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 19:29:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 19:29:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 19:29:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 19:31:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 19:31:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 19:31:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 19:33:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 19:33:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 19:33:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 19:58:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:55:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 21:55:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 21:55:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 21:55:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:55:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:55:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:55:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:55:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:55:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:55:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:55:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:55:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:55:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:56:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 21:56:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 21:56:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 21:56:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:56:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:56:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:56:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:56:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:56:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:56:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:56:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:56:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:56:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:56:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:56:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:56:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:56:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:56:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 21:56:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 21:56:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 21:56:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 21:56:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 21:56:17 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:22:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 22:22:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 22:22:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 22:22:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 22:22:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 22:22:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 22:22:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 22:22:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:22:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 22:22:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 22:22:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 22:22:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 22:22:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:22:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 22:22:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 22:22:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 22:22:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 22:22:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:22:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 22:22:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 22:22:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 22:22:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 22:22:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:22:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 21
+[04-Sep-2026 22:22:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 22
+[04-Sep-2026 22:22:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 30
+[04-Sep-2026 22:22:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[04-Sep-2026 22:22:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 78
+[04-Sep-2026 22:35:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 22:35:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 22:35:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[04-Sep-2026 22:49:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 60
+[04-Sep-2026 22:49:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 61
+[04-Sep-2026 22:49:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/wepay.php on line 67
+[06-Sep-2026 23:08:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin8/public_html/pay/adddeposit.php on line 63
+[11-Sep-2026 01:10:47 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[11-Sep-2026 10:26:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[11-Sep-2026 10:26:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 60
+[11-Sep-2026 10:26:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 61
+[11-Sep-2026 10:26:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 67
+[11-Sep-2026 11:30:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 60
+[11-Sep-2026 11:30:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 61
+[11-Sep-2026 11:30:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 67
+[15-Sep-2026 13:56:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[15-Sep-2026 13:56:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 13:56:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 13:56:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[15-Sep-2026 14:12:47 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[15-Sep-2026 14:12:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 14:12:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 14:12:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[15-Sep-2026 14:42:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 14:42:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 14:42:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[15-Sep-2026 16:50:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 60
+[15-Sep-2026 16:50:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 61
+[15-Sep-2026 16:50:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 67
+[15-Sep-2026 16:55:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 60
+[15-Sep-2026 16:55:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 61
+[15-Sep-2026 16:55:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/wepay.php on line 67
+[15-Sep-2026 16:56:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 16:56:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 16:56:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[15-Sep-2026 17:10:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 17:10:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 17:10:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[15-Sep-2026 21:24:08 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[15-Sep-2026 21:27:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[15-Sep-2026 21:27:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[15-Sep-2026 21:27:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[17-Sep-2026 22:44:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[19-Sep-2026 10:32:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[20-Sep-2026 13:45:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[21-Sep-2026 12:14:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[22-Sep-2026 04:11:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[22-Sep-2026 13:08:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[22-Sep-2026 13:12:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[22-Sep-2026 21:05:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[28-Sep-2026 21:52:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[01-Oct-2026 19:25:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[01-Oct-2026 21:47:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[02-Oct-2026 13:35:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[02-Oct-2026 20:18:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[03-Oct-2026 11:28:39 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[03-Oct-2026 13:09:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[04-Oct-2026 21:14:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[04-Oct-2026 23:53:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[05-Oct-2026 11:09:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[06-Oct-2026 19:41:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[07-Oct-2026 11:46:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[08-Oct-2026 12:21:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[08-Oct-2026 14:06:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[08-Oct-2026 14:10:46 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[08-Oct-2026 14:32:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[08-Oct-2026 19:16:46 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[09-Oct-2026 12:15:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[10-Oct-2026 14:43:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[10-Oct-2026 17:07:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[10-Oct-2026 19:19:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[10-Oct-2026 22:43:32 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[11-Oct-2026 16:24:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[11-Oct-2026 22:37:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[12-Oct-2026 17:30:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[12-Oct-2026 20:23:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[13-Oct-2026 12:06:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[13-Oct-2026 16:41:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 12:11:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 12:22:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 18:00:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 19:49:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 20:06:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[14-Oct-2026 20:58:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[15-Oct-2026 08:09:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[15-Oct-2026 10:02:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[16-Oct-2026 18:34:53 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[16-Oct-2026 19:39:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 35
+[16-Oct-2026 19:39:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 36
+[16-Oct-2026 19:39:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/depositconfirm.php on line 44
+[16-Oct-2026 21:33:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[17-Oct-2026 10:17:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[17-Oct-2026 10:22:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[17-Oct-2026 14:13:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[17-Oct-2026 16:41:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[18-Oct-2026 13:13:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[18-Oct-2026 14:46:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[18-Oct-2026 18:29:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[19-Oct-2026 11:58:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[19-Oct-2026 12:11:08 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[19-Oct-2026 14:37:06 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[20-Oct-2026 17:09:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[20-Oct-2026 17:11:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[26-Oct-2026 10:23:46 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[26-Oct-2026 12:59:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 11:32:12 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 11:47:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 12:01:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 12:44:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 14:02:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 17:03:10 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[27-Oct-2026 18:03:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[28-Oct-2026 12:46:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[28-Oct-2026 16:09:32 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[28-Oct-2026 18:31:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[29-Oct-2026 15:04:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[30-Oct-2026 10:32:51 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[30-Oct-2026 14:28:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[30-Oct-2026 14:53:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[30-Oct-2026 15:16:13 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwin9/public_html/pay/adddeposit.php on line 63
+[30-Oct-2026 22:36:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[01-Nov-2026 14:31:39 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[01-Nov-2026 15:50:40 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[01-Nov-2026 16:12:38 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/gshshsvdv/public_html/pay/wepay.php on line 28
+[01-Nov-2026 16:12:38 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/gshshsvdv/public_html/pay/wepay.php on line 29
+[01-Nov-2026 16:12:38 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/gshshsvdv/public_html/pay/wepay.php on line 30
+[01-Nov-2026 16:12:38 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/gshshsvdv/public_html/pay/wepay.php on line 31
+[01-Nov-2026 16:13:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Nov-2026 12:50:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Nov-2026 17:16:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Nov-2026 20:07:00 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[08-Nov-2026 13:40:49 Asia/Kolkata] PHP Warning:  Undefined array key "tyid" in /home/gshshsvdv/public_html/pay/wepay.php on line 28
+[08-Nov-2026 13:40:49 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home/gshshsvdv/public_html/pay/wepay.php on line 29
+[08-Nov-2026 13:40:49 Asia/Kolkata] PHP Warning:  Undefined array key "sign" in /home/gshshsvdv/public_html/pay/wepay.php on line 30
+[08-Nov-2026 13:40:49 Asia/Kolkata] PHP Warning:  Undefined array key "urlInfo" in /home/gshshsvdv/public_html/pay/wepay.php on line 31
+[20-Nov-2026 16:21:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 11:15:15 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 11:45:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 12:50:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 14:37:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 15:39:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[21-Nov-2026 16:41:39 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[23-Nov-2026 13:51:23 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[23-Nov-2026 14:01:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[23-Nov-2026 16:43:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[25-Nov-2026 12:21:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[25-Nov-2026 13:14:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[25-Nov-2026 17:35:49 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[26-Nov-2026 14:50:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[26-Nov-2026 14:52:03 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 11:09:29 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 15:09:52 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 15:16:36 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 16:58:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 17:17:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[27-Nov-2026 18:57:41 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[28-Nov-2026 10:09:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[28-Nov-2026 13:44:04 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[28-Nov-2026 16:36:34 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[28-Nov-2026 21:22:33 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[29-Nov-2026 12:59:09 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[29-Nov-2026 17:09:27 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[29-Nov-2026 20:48:39 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[29-Nov-2026 21:11:21 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[30-Nov-2026 01:13:40 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[30-Nov-2026 12:45:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[30-Nov-2026 17:58:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[01-Dec-2026 15:08:36 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 09:33:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 16:57:02 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 17:17:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 17:53:20 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 18:11:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 18:19:45 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 18:34:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 20:32:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[02-Dec-2026 21:29:37 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[03-Dec-2026 10:48:28 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[03-Dec-2026 14:24:08 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/gshshsvdv/public_html/pay/adddeposit.php on line 63
+[05-Dec-2026 15:27:45 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[05-Dec-2026 18:43:26 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[05-Dec-2026 19:02:42 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[05-Dec-2026 19:59:32 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[06-Dec-2026 11:11:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[06-Dec-2026 15:31:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[07-Dec-2026 11:43:50 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[07-Dec-2026 12:11:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[07-Dec-2026 17:26:05 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[07-Dec-2026 17:52:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[08-Dec-2026 23:19:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[09-Dec-2026 10:18:38 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[09-Dec-2026 15:36:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[09-Dec-2026 16:55:43 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[09-Dec-2026 21:55:18 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[12-Dec-2026 17:58:44 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[13-Dec-2026 08:48:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[13-Dec-2026 12:41:11 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[13-Dec-2026 14:57:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[13-Dec-2026 20:56:19 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[14-Dec-2026 06:53:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[14-Dec-2026 09:33:01 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[14-Dec-2026 12:19:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[14-Dec-2026 18:49:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63
+[14-Dec-2026 19:05:07 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home/yaarwinv/public_html/pay/adddeposit.php on line 63

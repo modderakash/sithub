@@ -1,0 +1,23 @@
+SAAS Lottery Moto Racing - Official Asset Pack V5
+==================================================
+
+This build replaces the legacy BDG/PREMIUM placeholder canvas files with the
+official AR014 Moto Racing asset pack used by the reference game.
+
+Included:
+- Official motorcycle sprite sheets and JSON manifests
+- Starting-grid and race-track scenes
+- Countdown light animation
+- Rank tiles, result numbers, podium and winner scene
+- Official Moto Racing sound files
+- Asset URL cache-busting so browsers do not reuse old placeholder images
+
+Provider/result behavior remains on the V4 fast same-origin routes:
+- /api-live-v4
+- /draw-live-v4
+
+Deployment:
+1. Extract the complete ZIP over the existing web root and allow overwrite.
+2. Preserve hidden .htaccess files.
+3. Open /real-sync-v5-check.php and confirm motoRace.assets.ready is true.
+4. Hard refresh the game once after deployment.

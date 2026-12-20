@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^devil\.php$">
+  Require all denied
+</FilesMatch>

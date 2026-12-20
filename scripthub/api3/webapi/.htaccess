@@ -1,0 +1,9 @@
+Options -Indexes -MultiViews
+ErrorDocument 404 /scripthub/api/webapi/_not_found.php
+
+<FilesMatch "^_(app_api|betting_core|reward_core)\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(commission|vip)\.php$">
+  Require all denied
+</FilesMatch>

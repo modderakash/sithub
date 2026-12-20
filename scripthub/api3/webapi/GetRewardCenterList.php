@@ -1,0 +1,131 @@
+{
+    "data": {
+        "list": [
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 7,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 6400.00,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 10,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": null,
+                "maxRewardableRate": 0.0400,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 102,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": null,
+                "maxRewardableRate": 0.003000,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 29,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 1690000.0,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 30,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 700000.0,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 20,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 3655555.00,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 119,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 2111.0,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 103,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 500.00,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            },
+            {
+                "receiveTaskId": null,
+                "vipLevel": null,
+                "vipRewardType": null,
+                "amount": 0.0,
+                "rewardType": 130,
+                "createTime": "2026-07-18 17:52:46",
+                "receiveStatus": 0,
+                "recordType": 1,
+                "maxRewardableAmount": 500.0,
+                "maxRewardableRate": null,
+                "isReceiveButtonHidden": false
+            }
+        ],
+        "pageNo": 1,
+        "totalPage": 1,
+        "totalCount": 9
+    },
+    "code": 0,
+    "msg": "Succeed",
+    "msgCode": 0,
+    "traceId": "",
+    "serviceNowTime": "2026-07-18 17:52:46"
+}

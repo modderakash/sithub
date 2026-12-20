@@ -1,0 +1,15 @@
+BDG SIMPLE PHP UNIFIED ADMIN
+Release: V11 Premium Full
+Build date: 2026-07-22
+Schema: 20260722-v11.7
+
+Highlights:
+- Login/session compatibility repair
+- Premium responsive admin UI with local SVG icons and animation
+- Granular server-side administrator RBAC
+- Transactional deposit and withdrawal approvals
+- First-party user/admin live chat and support tickets
+- Unified game controls and safer settlement/provider callbacks
+- Local dependencies, restored assets and release security hardening
+
+Read README_V11_PREMIUM_RELEASE.md before deployment.

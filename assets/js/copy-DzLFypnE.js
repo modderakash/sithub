@@ -1,0 +1,1 @@
+import{T as o}from"./index-DO1iGk86.js?v=real-sync-v8-moto-css";const n=t=>{if(!t)return;const e=document.createElement("input");e.setAttribute("readonly","readonly"),e.setAttribute("value",t.toLocaleString()),document.body.appendChild(e),e.select(),document.execCommand("Copy"),document.body.removeChild(e),o.showSuccessToast("copySuccess")};export{n as c};

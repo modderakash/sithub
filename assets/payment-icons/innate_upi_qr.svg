@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="25" fill="#fff"/>
+  <g fill="none" stroke="#151515" stroke-width="7">
+    <path d="M18 18h30v30H18zM80 18h30v30H80zM18 80h30v30H18z"/>
+  </g>
+  <g fill="#151515">
+    <path d="M28 28h10v10H28zM90 28h10v10H90zM28 90h10v10H28zM61 17h9v20h-9zM61 47h9v12h-9zM78 60h12v10H78zM98 60h12v20H98zM59 78h11v32H59zM78 80h10v10H78zM98 91h12v19H98zM79 101h10v9H79z"/>
+  </g>
+  <circle cx="64" cy="64" r="15" fill="#17b978"/>
+  <text x="64" y="69" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">QR</text>
+</svg>

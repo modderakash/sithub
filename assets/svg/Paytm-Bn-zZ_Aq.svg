@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 56" role="img" aria-labelledby="title">
+  <title id="title">Paytm</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef8ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="158" height="54" rx="14" fill="url(#bg)" stroke="#d7e9f7" stroke-width="2"/>
+  <path d="M21 19h12c8 0 13 4 13 11S41 41 33 41h-5v7h-7V19zm7 6v10h5c4 0 6-2 6-5s-2-5-6-5h-5z" fill="#002970"/>
+  <text x="51" y="39" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" fill="#002970">pay</text>
+  <text x="101" y="39" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" fill="#00baf2">tm</text>
+</svg>

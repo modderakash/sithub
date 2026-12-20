@@ -1,0 +1,15 @@
+<?php
+require_once __DIR__ . '/core/layout.php';
+admin_require_login();
+$days=max(7,min(90,(int)($_GET['days']??30)));$rows=[];
+$hasDepDate=app_table_exists('thevani')&&app_column_exists('thevani','dinankavannuracisi');
+$hasWdDate=app_table_exists('hintegedukolli')&&app_column_exists('hintegedukolli','dinankavannuracisi');
+$hasUserDate=app_table_exists('shonu_subjects')&&app_column_exists('shonu_subjects','createdate');
+for($i=$days-1;$i>=0;$i--){$day=date('Y-m-d',strtotime("-$i day"));$safe=$conn->real_escape_string($day);$dep=$hasDepDate?admin_scalar("SELECT COALESCE(SUM(motta),0) FROM thevani WHERE DATE(dinankavannuracisi)='$safe'",0):0;$wd=$hasWdDate?admin_scalar("SELECT COALESCE(SUM(motta),0) FROM hintegedukolli WHERE DATE(dinankavannuracisi)='$safe'",0):0;$users=$hasUserDate?admin_scalar("SELECT COUNT(*) FROM shonu_subjects WHERE DATE(createdate)='$safe'",0):0;$rows[]=['date'=>$day,'deposits'=>$dep,'withdrawals'=>$wd,'new_users'=>$users,'net'=>$dep-$wd];}
+if(($_GET['export']??'')==='csv'){header('Content-Type:text/csv');header('Content-Disposition:attachment; filename="bdg-report-'.$days.'-days.csv"');$o=fopen('php://output','w');fputcsv($o,['Date','Deposits','Withdrawals','Net Flow','New Users']);foreach($rows as $r)fputcsv($o,[$r['date'],$r['deposits'],$r['withdrawals'],$r['net'],$r['new_users']]);fclose($o);exit;}
+$totalDep=array_sum(array_column($rows,'deposits'));$totalWd=array_sum(array_column($rows,'withdrawals'));$newUsers=array_sum(array_column($rows,'new_users'));
+admin_page_header('Reports & Analytics','reports');
+?>
+<div class="metric-row" style="margin-bottom:16px"><div class="card metric-box"><span><?=$days?>-day deposits</span><strong>₹<?=number_format($totalDep,2)?></strong></div><div class="card metric-box"><span><?=$days?>-day withdrawals</span><strong>₹<?=number_format($totalWd,2)?></strong></div><div class="card metric-box"><span>Net cash flow</span><strong>₹<?=number_format($totalDep-$totalWd,2)?></strong></div><div class="card metric-box"><span>New users</span><strong><?=number_format($newUsers)?></strong></div></div>
+<div class="card panel"><div class="panel-head"><div><h2>Daily operational report</h2><p>Choose a reporting period and export the same data as CSV.</p></div><div class="actions"><a class="btn secondary" href="?days=7">7D</a><a class="btn secondary" href="?days=30">30D</a><a class="btn secondary" href="?days=90">90D</a><a class="btn" href="?days=<?=$days?>&export=csv"><i class="fa-solid fa-download"></i> Export CSV</a></div></div><div class="table-wrap"><table><thead><tr><th>Date</th><th>Deposits</th><th>Withdrawals</th><th>Net Flow</th><th>New Users</th></tr></thead><tbody><?php foreach(array_reverse($rows) as $r):?><tr><td><?=admin_h($r['date'])?></td><td>₹<?=number_format($r['deposits'],2)?></td><td>₹<?=number_format($r['withdrawals'],2)?></td><td><span class="pill <?=$r['net']>=0?'enabled':'disabled'?>">₹<?=number_format($r['net'],2)?></span></td><td><?=number_format($r['new_users'])?></td></tr><?php endforeach;?></tbody></table></div></div>
+<?php admin_page_footer(); ?>

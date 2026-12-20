@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="25" fill="#fff"/>
+  <circle cx="64" cy="54" r="39" fill="none" stroke="#d9e2ec" stroke-width="3"/>
+  <path d="M35 40h18v18H35zm5 5v8h8v-8zM75 40h18v18H75zm5 5v8h8v-8zM35 65h18v18H35zm5 5v8h8v-8zM60 40h7v13h-7zm0 20h7v7h-7zm8 8h8v15h-8zm16-2h9v8h-9zm-24 9h7v8h-7z" fill="#0b2948"/>
+  <text x="64" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#00b9f5">paytm</text>
+</svg>

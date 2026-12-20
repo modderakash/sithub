@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="25" fill="#fff"/>
+  <path d="M17 22h22v7H24v15h-7zm72 0h22v22h-7V29H89zM17 84h7v15h15v7H17zm87 0h7v22H89v-7h15z" fill="#20242b"/>
+  <rect x="30" y="47" width="68" height="34" rx="8" fill="#f4f7fa"/>
+  <path d="M40 55h13l-8 18H32z" fill="#ed7b2e"/>
+  <path d="M52 55h13l-8 18H44z" fill="#22a55f"/>
+  <text x="79" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#27364a">UPI</text>
+</svg>

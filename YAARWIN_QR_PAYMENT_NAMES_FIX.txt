@@ -1,0 +1,33 @@
+YAARWIN PAYMENT QR + TYPE NAMES FIX
+Build: 2026-07-30
+
+CHANGES
+
+1. The enabled local UPI/QR method now displays these four payment cards:
+   - UPI-QR
+   - Innate UPI-QR
+   - PAYTM-QR
+   - UPI-QR PAY
+
+2. Every card uses a unique payTypeID while retaining the working generic
+   payID 1 and the same-domain /pay/wepay checkout.
+
+3. GetRechargeTypes preserves the selected payment card name.
+
+4. The payment QR is fully responsive:
+   - desktop maximum: 320 x 320 px
+   - mobile maximum: 290 x 290 px
+   - image, canvas and SVG QR variants stay inside the payment card
+   - page horizontal overflow is blocked
+   - long UPI IDs wrap without pushing the COPY button outside
+
+DEPLOYMENT
+
+1. Back up the current website files and database.
+2. Extract this complete ZIP over the website document root.
+3. Keep the existing config/database.php values.
+4. Clear browser and server/CDN cache.
+5. Open /yaarwin-payment-fix-check.php and confirm "ready": true.
+6. Open Deposit and test all four payment cards.
+
+No database import is required.
