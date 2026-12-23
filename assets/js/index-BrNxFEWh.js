@@ -1,1 +1,0 @@
-import{_ as e,F as n,H as i}from"./index-DO1iGk86.js?v=real-sync-v8-moto-css";const a={};function c(s,t){return n(),i("div")}const r=e(a,[["render",c],["__file","/home/jenkins/agent/workspace/AR015-Pages-india-bdgwin/src/views/main/PointDetail/index.vue"]]);export{r as default};

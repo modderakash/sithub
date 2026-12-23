@@ -1,1 +1,0 @@
-import{_ as e,F as n,H as a}from"./index-B0odO8FB.js";const i={};function c(r,s){return n(),a("div")}const o=e(i,[["render",c],["__file","/home/jenkins/agent/workspace/AR095-Pages-india-yaarwin/src/views/main/PointDetail/index.vue"]]);export{o as default};

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="25" fill="#fff"/>
-  <path d="M13 13h37v37H13zm8 8v21h21V21zM78 13h37v37H78zm8 8v21h21V21zM13 78h37v37H13zm8 8v21h21V86z" fill="#191919"/>
-  <path d="M61 15h9v9h-9zm0 18h9v18h-9zm0 30h9v9h-9zm17-3h9v18h-9zm18 0h19v9H96zM60 82h10v33H60zm18 6h9v9h-9zm18-10h19v9H96zm0 19h9v18h-9zm10 9h9v9h-9z" fill="#191919"/>
-  <path d="M19 59h90v13H19z" fill="#f25b35"/>
-  <text x="64" y="69" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">UPI QR</text>
-</svg>

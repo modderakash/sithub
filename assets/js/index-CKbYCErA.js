@@ -1,1 +1,0 @@
-import{_ as e,F as n,H as t}from"./index-C5pt7ueH.js?v=real-sync-v8-moto-css";const a={};function c(i,o){return n(),t("div")}const s=e(a,[["render",c],["__file","/home/jenkins/agent/workspace/AR014-Pages-india-lottery7/src/views/main/PointDetail/index.vue"]]);export{s as default};
